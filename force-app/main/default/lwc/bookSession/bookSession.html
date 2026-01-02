@@ -1,0 +1,31 @@
+<template>
+    <lightning-card title="Speaker Details & Booking">
+
+        <template if:true={speaker}>
+            <p><strong>Name:</strong> {speaker.Name}</p>
+            <p><strong>Speciality:</strong> {speaker.Speciality__c}</p>
+            <p><strong>Bio:</strong> {speaker.Bio__c}</p>
+
+            <lightning-input
+                type="date"
+                label="Select Session Date"
+                value={selectedDate}
+                onchange={handleDateChange}>
+            </lightning-input>
+
+            <lightning-button
+                label="Create Assignment"
+                onclick={handleCreateAssignment}
+                disabled={isDisabled}
+                class="slds-m-top_small">
+            </lightning-button>
+        </template>
+
+        <template if:false={speaker}>
+            <p class="slds-p-around_small">
+                Select a speaker from the left panel
+            </p>
+        </template>
+
+    </lightning-card>
+</template>

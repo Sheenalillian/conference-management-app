@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>Speaker Selected</masterLabel>
+    <description>Channel for cross-component communication of selected speaker</description>
+    <isExposed>true</isExposed>
+</LightningMessageChannel>
